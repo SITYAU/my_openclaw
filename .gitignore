@@ -1,3 +1,6 @@
+# .gitignore for OpenClaw
+# Do not track sensitive files or large/generated data
+
 # Secrets & Config
 *.json
 *.bak*
