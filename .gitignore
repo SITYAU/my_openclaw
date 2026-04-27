@@ -1,0 +1,22 @@
+# Secrets & Config
+*.json
+*.bak*
+*.clobbered*
+*.last-good
+
+# Large runtime directories
+plugin-runtime-deps/
+logs/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
